@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 90" role="img" aria-labelledby="title">
+  <title id="title">Wanet Telecom Limited</title>
+  <rect x="5" y="5" width="80" height="80" rx="20" fill="#103940"/>
+  <path d="M20 30 31 62 45 42 59 62 70 30" fill="none" stroke="#69DDBB" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+  <circle cx="68" cy="21" r="5" fill="#D2E76B"/>
+  <text x="104" y="54" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">WANET</text>
+  <text x="107" y="76" fill="#B8D7D1" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">TELECOM LIMITED</text>
+</svg>

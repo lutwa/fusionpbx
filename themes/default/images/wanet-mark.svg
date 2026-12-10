@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-labelledby="title">
+  <title id="title">Wanet Telecom Limited</title>
+  <rect x="3" y="3" width="74" height="74" rx="18" fill="#103940"/>
+  <path d="M17 25 27 55 40 36 53 55 63 25" fill="none" stroke="#69DDBB" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+  <circle cx="61" cy="17" r="5" fill="#D2E76B"/>
+</svg>
