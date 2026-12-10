@@ -28,6 +28,10 @@ Software Requirements
 - FusionPBX will run on Debian, Ubuntu LTS, FreeBSD, CentOS, and more.
 - [FusionPBX Installer](https://www.fusionpbx.com/download.php)
 
+## Wanet Managed Hosting Guides
+
+For this Wanet-branded hosted service, see the [managed hosting guide index](docs/managed-hosting/README.md) for deployment, development, and maintenance guidance.
+
 How to Install FusionPBX
 ----------------------------
 * As root do the following:
